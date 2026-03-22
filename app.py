@@ -238,7 +238,6 @@ with gr.Blocks(css=CUSTOM_CSS, title="Speech Emotion Recognizer") as demo:
             audio_upload = gr.Audio(
                 label="Upload or Record",
                 type="filepath",
-                sources=["upload", "microphone"],
             )
             analyze_btn = gr.Button("Analyze Emotion", variant="primary")
             clear_btn   = gr.Button("Clear", variant="secondary")
