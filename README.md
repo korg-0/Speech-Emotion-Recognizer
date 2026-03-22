@@ -10,7 +10,8 @@ pinned: false
 ---
 
 # Speech Emotion Recognizer
-A speech emotion recognition app built with Gradio trained on the RAVDESS dataset.
+A speech emotion recognition app built with Gradio trained on the RAVDESS dataset using Random Forest algorithm.
+Currently presenting an approximate 67% accuracy score.
 
 # Web App
 https://huggingface.co/spaces/korg-0/speech-emotion-recognizer
